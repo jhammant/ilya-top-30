@@ -8,6 +8,7 @@
     "build:static": "node scripts/bundle-data.js && next build",
     "start": "next start",
     "lint": "next lint",
+    "test": "node --test tests/layout.test.mjs",
     "bundle-data": "node scripts/bundle-data.js",
     "serve": "npx serve out"
   },
