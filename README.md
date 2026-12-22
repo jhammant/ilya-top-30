@@ -18,7 +18,7 @@
 
 <br />
 
-[**Live Demo**](#) · [**Features**](#features) · [**Quick Start**](#quick-start) · [**Tech Stack**](#tech-stack)
+[**Live Demo**](https://ilya-top-30.hammant.io/) · [**Features**](#features) · [**Quick Start**](#quick-start) · [**Tech Stack**](#tech-stack)
 
 </div>
 
@@ -27,6 +27,10 @@
 ## What is this?
 
 **Ilya's Top 30** is an interactive learning platform built around Ilya Sutskever's famous reading list — a curated collection of 26 papers and resources that form the intellectual foundation of modern AI.
+
+**Try it now at [ilya-top-30.hammant.io](https://ilya-top-30.hammant.io/).** There is nothing to install and no account to create, and your progress is saved in your browser.
+
+[![A paper page on the live site, with a summary, a quiz and flashcards](assets/figs/live-site.png)](https://ilya-top-30.hammant.io/)
 
 The problem with reading academic papers? It's hard. There's no structure, no guidance, and it's easy to get overwhelmed.
 
@@ -241,6 +245,6 @@ This project is licensed under the AGPL-3.0 License - see the [LICENSE](LICENSE)
 
 **Start your journey to mastering the foundations of modern AI.**
 
-[Get Started →](http://localhost:3782/welcome)
+[Get Started →](https://ilya-top-30.hammant.io/welcome/)
 
 </div>
