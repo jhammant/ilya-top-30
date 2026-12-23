@@ -276,6 +276,19 @@ NEXT_PUBLIC_API_BASE=http://localhost:8001
 NEXT_PUBLIC_WS_BASE=ws://localhost:8001
 ```
 
+### Public Site Settings
+
+These are optional and read when the site is built. With the two analytics
+settings unset, the build contains no analytics scripts.
+
+| Variable                        | Purpose                                                       |
+| ------------------------------- | ------------------------------------------------------------- |
+| `NEXT_PUBLIC_APP_URL`           | Address of the site, used for the image in link previews       |
+| `NEXT_PUBLIC_ANALYTICS_SCRIPT`  | Address of a page-view script to load on every page           |
+| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | Google Analytics measurement ID                               |
+
+The project's own site sets them in `.github/workflows/deploy.yml`.
+
 ### Next.js Configuration
 
 Key settings in `next.config.js`:

@@ -42,6 +42,11 @@ jobs:
 
       - name: Build
         run: npm run build
+        env:
+          NEXT_PUBLIC_APP_URL: https://ilya-top-30.hammant.io
+          # Only this repository's own site counts visits; forks build without analytics.
+          NEXT_PUBLIC_ANALYTICS_SCRIPT: ${{ github.repository == 'jhammant/ilya-top-30' && 'https://hammantlabs.com/a.js' || '' }}
+          NEXT_PUBLIC_GA_MEASUREMENT_ID: ${{ github.repository == 'jhammant/ilya-top-30' && 'G-45GD12EB87' || '' }}
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
